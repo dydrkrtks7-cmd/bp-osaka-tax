@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hapjeong-info-note.cheongdam-shirts-zone.xyz/sitemap.xml
